@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: aliceblue;
+}
+
+.page {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    flex-direction: column;
+    width: 600px;
+    height: auto;
+    min-height: 300px;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.nameButton {
+    background-color: aliceblue;
+    width: 150px;
+    height: 30px;
+}
+.poiskButton{
+    background-color: aliceblue;
+    width: 120px;
+    height: 30px;
+}
+
+.categorylist{
+    height: 25px;
+    border-radius: 10px;
+}
