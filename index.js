@@ -65,3 +65,20 @@ nameList.addEventListener('click', () => {
     }
 })
 
+
+poisk.addEventListener('click', () => {
+    const query = objectName.value.trim();
+    const foundItem = tovar.find((item) => item.id === query);
+    
+    descriptionlist.textContent = '';
+    
+    if (foundItem) {
+    const descText = document.createTextNode(foundItem.description);
+    
+    descriptionlist.append(descText);
+    } else {
+        descriptionlist.textContent = 'Предмет с таким кодом не найден';
+    }
+    });
+
+   
