@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="page">
+        <h1>Каталог товаров</h1>
+        <div class="sidebar">
+            <div class="group">
+                <label for="categoryList">Категория</label>
+                <select id="categoryList" class="reportlist">
+                    <option value="">Выберите категорию товара</option>
+                    <option value="Мячик">Мячик</option>
+                    <option value="Дразнилка">Дразнилка</option>
+                    <option value="Коврик под миски">Коврик под миски</option>
+                </select>
+                <label class="filter">
+                    <input type="checkbox" id="local"> Только в наличии
+                </label>
+            </div>
+        </div>
+        <main class="catalog">
+            <ul class="list" id="objectList"></ul>
+        </main>
+        <button id="nameList">Показать названия</button>
+        <p id="namelist"></p>
+        <h3>Поиск по инвертарному коду</h3>
+        <label> Код
+            <input class="poisk" type="text" id="objectName">
+        </label>
+        <button id="poisk">Найти</button>
+        <p id="descriptionlist"></p>
+    </div>
+</body>
+</html>
