@@ -13,7 +13,6 @@ const tovar = [
     { id: 5, title: "Коврик под миску", category: "Коврик под миски", done: false, description: "Удобный коврик по миски с едои и водой" }
 ]
 
-
 function getFiltered() {
     const categoryListValue = categoryList.value
     return tovar.filter((ws) => {
@@ -32,7 +31,7 @@ function getFiltered() {
         }
         else {
             return ws
-        } 
+        }
     })
 }
 
@@ -45,10 +44,6 @@ function CreateList() {
             item.textContent = `${t.title} · ${t.id} · ${t.category} · В наличии`
         } else {
             item.textContent = `${t.title} · ${t.id} · ${t.category} · Нет вналичии`
-        }
-
-        if (getFiltered === ""){
-            item.textContent = "Товары не найдены"
         }
 
         objectList.append(item)
